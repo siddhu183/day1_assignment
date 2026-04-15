@@ -1,0 +1,6 @@
+1 What is Java?
+Java is a high-level, object-oriented programming language.
+2 What is JVM?
+JVM stands for Java Virtual Machine.
+3 What is OOP?
+OOP means Object-Oriented Programming.
